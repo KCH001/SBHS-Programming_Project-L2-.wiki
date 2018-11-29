@@ -10,7 +10,7 @@ _- My JavaScript Game Is An Online Highway Rush Arcade Game_
 
 ### **The Objective Of Highway Rush:**
 
-_- Highway Rush Arcade Game Where The Players Will Try To Pass As Many Cars As Possible, While Dodging Oncoming Traffic_
+_- Highway Rush Arcade Game Where The Players Will Try To Pass As Many Cars As Possible While Dodging Oncoming Traffic_
 
 ### **How Do You Lose**
 
