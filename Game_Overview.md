@@ -2,19 +2,19 @@
 
 ### **My Initial idea of My JavaScript Game:**
 
-_- For my game, I wished to have a Car game which is similar to a highway chase game where the character car needs to weave through traffic to get through the lane and the oncoming traffic without trying to get hit. _
+_- For my game, I wished to have a Car game which is similar to a highway chase game where the character car needs to weave through traffic to get through the lane and the oncoming traffic without trying to get hit._
 
 ### **What Is My JavaScript Game:**
 
-_- My JavaScript Game Is An Online Highway Rush Arcade Game_
+_- My JavaScript Game Is An Online Highway Rush Arcade Game._
 
 ### **The Objective Of Highway Rush:**
 
-_- Highway Rush Arcade Game Where The Players Will Try To Pass As Many Cars As Possible While Dodging Oncoming Traffic_
+_- Highway Rush Arcade Game Where The Players Will Try To Pass As Many Cars As Possible While Dodging Oncoming Traffic._
 
-### **How Do You Lose**
+### **How Do You Lose:**
 
-_- By hitting an Oncoming Car The Game is instantly Over, Hence you Lose _
+_- By hitting an Oncoming Car The Game is instantly Over, Hence you Lose._
 
 
 
